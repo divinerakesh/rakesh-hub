@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta name="description" content="Rakesh — technology enthusiast, curious learner and digital creator. Explore my profile, interests and projects in 3D.">
+  <meta property="og:title" content="Rakesh | Personal Portfolio">
+  <meta property="og:description" content="Technology, ideas and things I'm building.">
+  <meta property="og:type" content="website">
+  <title>Rakesh | 3D Portfolio</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div id="labels" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="top">
+    <button id="home" class="brand" type="button" aria-label="Back to the hub">
+      <span class="brand-mark">R</span><span>rakesh portfolio</span>
+    </button>
+    <div class="swatches" id="swatches" role="group" aria-label="Colour theme"></div>
+    <nav id="nav" aria-label="Sections"></nav>
+  </header>
+
+  <section class="hero" id="hero">
+    <div class="eyebrow mono"><span class="status-dot"></span><span id="heroEyebrow"></span></div>
+    <p class="overline mono" id="heroOverline"></p>
+    <h1 id="heroTitle"></h1>
+    <p class="lead" id="heroLead"></p>
+    <div class="meta mono" id="heroMeta"></div>
+    <p class="hint mono" id="hint"></p>
+  </section>
+
+  <aside id="panel" class="panel" aria-live="polite" hidden>
+    <button id="close" class="close" type="button" aria-label="Close and return to the hub">&times;</button>
+    <div id="panelBody"></div>
+    <div class="pager">
+      <button id="prev" type="button">&larr; Prev</button>
+      <button id="next" type="button">Next &rarr;</button>
+    </div>
+  </aside>
+
+  <footer class="legal mono">&copy; <span id="year"></span> Rakesh. Made with intention.</footer>
+
+  <div id="nowebgl" hidden>
+    <p class="mono">3D isn't available in this browser, so here's the content:</p>
+  </div>
+
+  <noscript><p style="position:fixed;inset:auto 0 20px;text-align:center;color:#9aa39b">This portfolio needs JavaScript.</p></noscript>
+
+  <script src="js/bundle.js"></script>
+  <script src="chatbot-widget.js" data-endpoint="/api/chat" data-title="Ask about my work" data-accent="#007ba7"></script>
+</body>
+</html>
