@@ -1,0 +1,6 @@
+
+name = "rakesh-3d-portfolio"
+compatibility_date = "2026-12-11"
+
+[assets]
+directory = "./"
